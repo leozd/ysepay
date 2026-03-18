@@ -22,7 +22,9 @@ class MerchantScanReportCommand extends Command
         'mchType',
         'orgNo',
         'appletAppid',
-        'bankName'
+        'bankName',
+        'idValidDateBegin',
+        'idValidDateEnd'
     ];
 
     public function build($params)
